@@ -1,0 +1,11 @@
+{
+  "emails_in": 12,
+  "genuine_enquiries": 5,
+  "kept_away_from_estimators": 6,
+  "acknowledged_by_email": 4,
+  "phone_callbacks": 1,
+  "slowest_ack_minutes": 2,
+  "pipeline_value_gbp": 335500,
+  "needs_a_human": 1,
+  "escalated_to_callum": 1
+}

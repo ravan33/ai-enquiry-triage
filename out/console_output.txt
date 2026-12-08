@@ -1,0 +1,37 @@
+Classifier: RuleClassifier
+
+#    Subject                                    Category            Sent to
+--------------------------------------------------------------------------------------------
+m01  Air con for our new surgery                new_enquiry         Dana Whitlock  [L-2601]
+m02  New website enquiry                        new_enquiry         Marek Zielinski  [L-2602]
+m03  WINTER SALE: 20% off split units this wee  supplier_marketing  Suppliers folder
+m04  Phone message - boiler replacement         new_enquiry         Marek Zielinski  [L-2603]
+m05  Re: annual service - still waiting         service_request     Service Desk
+m06  New tender alert: HVAC maintenance framew  tender_alert        Callum's tender digest
+m07  Apprentice engineer application            job_applicant       Office team
+m08  New website enquiry                        new_enquiry         Jo Parfitt  [L-2604]
+m09  Design and build - new office fit out She  new_enquiry         Marek Zielinski  [L-2605]
+m10  Phone message                              service_request     Service Desk
+m11  Re: We've received your enquiry (L-2601)   lead_update         Dana Whitlock  [L-2601]
+m12  Quick question                             other               Needs a human
+
+Follow-up check at Wed 09 Dec 09:00:
+  L-2601 (Dana Whitlock): Contacted after 3.6 hours
+  L-2602 (Marek Zielinski): No contact after 25.1 hours, so Callum has been told
+  L-2603 (Marek Zielinski): Contacted after 0.7 hours
+  L-2604 (Jo Parfitt): Contacted after 4.8 hours
+  L-2605 (Marek Zielinski): No contact after 23.5 hours, so Marek got a reminder
+
+Summary: {
+  "emails_in": 12,
+  "genuine_enquiries": 5,
+  "kept_away_from_estimators": 6,
+  "acknowledged_by_email": 4,
+  "phone_callbacks": 1,
+  "slowest_ack_minutes": 2,
+  "pipeline_value_gbp": 335500,
+  "needs_a_human": 1,
+  "escalated_to_callum": 1
+}
+
+Wrote /home/claude/portfolio/ai-enquiry-triage/out/demo.html and the rest of the outputs

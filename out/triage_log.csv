@@ -1,0 +1,13 @@
+email,received,from,subject,category,confidence,sent_to,why,lead,existing_customer,ack_sent_to,ack_minutes
+m01,2026-12-08T07:42:00,priya.shah@northgatedental.co.uk,Air con for our new surgery,new_enquiry,0.85,Dana Whitlock,Air conditioning work,L-2601,,priya.shah@northgatedental.co.uk,2
+m02,2026-12-08T07:55:00,noreply@tarnwick-climate.co.uk,New website enquiry,new_enquiry,0.85,Marek Zielinski,Ventilation work,L-2602,C-0981 Bradley Joinery Ltd,tom@bradleyjoinery.co.uk,2
+m03,2026-12-08T08:03:00,offers@climatesuppliesdirect.com,WINTER SALE: 20% off split units this week only,supplier_marketing,0.9,Suppliers folder,"Supplier marketing, filed away",,,,
+m04,2026-12-08T08:10:00,reception@tarnwick-climate.co.uk,Phone message - boiler replacement,new_enquiry,0.85,Marek Zielinski,Heating work,L-2603,,,
+m05,2026-12-08T08:21:00,linda.moore@aireviewoffices.co.uk,Re: annual service - still waiting,service_request,0.8,Service Desk,Existing customer asking about a service or repair,,C-1042 Aire View Offices,,
+m06,2026-12-08T08:40:00,alerts@tenderfeed.co.uk,New tender alert: HVAC maintenance framework - Calderdale,tender_alert,0.95,Callum's tender digest,"Tender alert, goes into Callum's Friday digest",,,,
+m07,2026-12-08T09:02:00,jamie.kerr88@gmail.com,Apprentice engineer application,job_applicant,0.9,Office team,"Job applicant, passed to the office team",,,,
+m08,2026-12-08T09:15:00,noreply@tarnwick-climate.co.uk,New website enquiry,new_enquiry,0.85,Jo Parfitt,"Looks like a small job (about £2,500), so it goes to small works",L-2604,,sophie@littlebeancafe.co.uk,2
+m09,2026-12-08T09:30:00,m.ellison@ellisonproperty.co.uk,Design and build - new office fit out Sheffield,new_enquiry,0.85,Marek Zielinski,Design and build work,L-2605,,m.ellison@ellisonproperty.co.uk,2
+m10,2026-12-08T09:48:00,reception@tarnwick-climate.co.uk,Phone message,service_request,0.8,Service Desk,Existing customer asking about a service or repair,,C-1107 York Car Sales,,
+m11,2026-12-08T10:12:00,priya.shah@northgatedental.co.uk,Re: We've received your enquiry (L-2601),lead_update,1.0,Dana Whitlock,Reply about existing lead L-2601,L-2601,,,
+m12,2026-12-08T10:30:00,ben.hartley@outlook.com,Quick question,other,0.4,Needs a human,"Not confident enough (40%), so a person checks it",,,,

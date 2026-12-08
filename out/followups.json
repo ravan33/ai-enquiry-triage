@@ -1,0 +1,37 @@
+[
+  {
+    "lead_id": "L-2601",
+    "owner": "Dana Whitlock",
+    "status": "contacted",
+    "detail": "Contacted after 3.6 hours",
+    "hours": 3.6
+  },
+  {
+    "lead_id": "L-2602",
+    "owner": "Marek Zielinski",
+    "status": "escalated",
+    "detail": "No contact after 25.1 hours, so Callum has been told",
+    "hours": 25.1
+  },
+  {
+    "lead_id": "L-2603",
+    "owner": "Marek Zielinski",
+    "status": "contacted",
+    "detail": "Contacted after 0.7 hours",
+    "hours": 0.7
+  },
+  {
+    "lead_id": "L-2604",
+    "owner": "Jo Parfitt",
+    "status": "contacted",
+    "detail": "Contacted after 4.8 hours",
+    "hours": 4.8
+  },
+  {
+    "lead_id": "L-2605",
+    "owner": "Marek Zielinski",
+    "status": "reminder",
+    "detail": "No contact after 23.5 hours, so Marek got a reminder",
+    "hours": 23.5
+  }
+]

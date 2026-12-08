@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarnwick enquiry triage, demo run</title>
+<style>
+:root{--ink:#1c2321;--muted:#66706c;--line:#e3e8e6;--bg:#f6f8f7;--brand:#0f6b57}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:36px 0 12px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:760px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+.tile b{display:block;font-size:24px;color:var(--brand)}.tile span{font-size:13px;color:var(--muted)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.card summary{display:grid;grid-template-columns:52px 1fr 170px 210px;gap:12px;align-items:center;padding:12px 16px;cursor:pointer;list-style:none}
+.card summary::-webkit-details-marker{display:none}.card[open] summary{border-bottom:1px solid var(--line)}
+.time{font-variant-numeric:tabular-nums;color:var(--muted)}
+.chip{justify-self:start;display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);white-space:nowrap}
+.muted{color:var(--muted)}.small{font-size:13px}
+.body{padding:16px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.h{font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:4px}
+pre{white-space:pre-wrap;font:13.5px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);padding:12px;border-radius:8px;margin:6px 0}
+.why{font-weight:600;margin:4px 0}ul{margin:4px 0 8px;padding-left:18px}li{margin:3px 0}
+.att{display:inline-block;font-size:13px;margin-right:10px;color:var(--muted)}
+.ack{margin-top:14px;border:1px solid #cfe3dc;border-radius:8px;padding:10px 12px;background:#f3faf7}
+.ack-h{font-size:13px;font-weight:600;color:var(--brand)}.ack pre{background:#fff;font:14.5px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--muted)}
+.hint{font-size:13px;color:var(--muted);margin:-4px 0 10px}
+@media(max-width:760px){.card summary{grid-template-columns:44px 1fr}.cols{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>Tarnwick Climate Services: sales inbox triage</h1>
+<p class="lead">A demo run of the prototype on a morning's sample inbox (all invented). Each email is read, sorted and sent to the right person within a couple of minutes. Real enquiries get a reply straight away and a lead in the job system. Click any email to see what happened and why.</p>
+<div class="tiles"><div class="tile"><b>12</b><span>emails in</span></div><div class="tile"><b>5</b><span>genuine enquiries</span></div><div class="tile"><b>6</b><span>kept away from estimators</span></div><div class="tile"><b>2 min</b><span>slowest acknowledgement (target 60)</span></div><div class="tile"><b>£335,500</b><span>rough value of today&#x27;s leads</span></div><div class="tile"><b>1</b><span>escalated to Callum next morning</span></div></div>
+<h2>Tuesday morning's inbox</h2><p class="hint">Click an email to open it.</p>
+
+<details class="card">
+  <summary>
+    <span class="time">07:42</span>
+    <span class="subj"><b>Priya Shah</b><br><span class="muted">Air con for our new surgery</span></span>
+    <span class="chip" style="--c:#0f6b57">New enquiry</span>
+    <span class="to">→ <b>Dana Whitlock</b><br><span class="muted">L-2601</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From priya.shah@northgatedental.co.uk</div>
+        <pre>Hi, we are opening a new dental surgery on Kirkstall Road, Leeds LS4 2AB and need air conditioning in 4 treatment rooms and reception. Ground floor of a converted office. We&#x27;d like it fitted before we open in March. Could someone come and look? Thanks, Priya Shah, Practice Manager, 0113 496 0123</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Air conditioning work</p><ul><li>Lead L-2601 created in the job system (new customer)</li><li>Acknowledgement sent to priya.shah@northgatedental.co.uk after 2 min, asking for 2 missing details</li><li>Teams message and email to Dana Whitlock with a short summary and a link to the lead</li><li>First contact due by Wed 09 Dec 07:42. Callum is told if it&#x27;s missed</li></ul>
+        <p class="muted small">Rough value: £15,000 · Confidence: 85%</p></div>
+    </div><div class="ack"><div class="ack-h">Email sent to the customer · We&#x27;ve received your enquiry (L-2601)</div><pre>Hi Priya,
+
+Thanks for getting in touch with Tarnwick Climate Services. We&#x27;ve got your enquiry and Dana Whitlock will be looking after it. Dana will call or email you within one working day.
+
+So we can give you an accurate price, it would help if you could reply with:
+  - What is installed at the moment, if anything
+  - A few photos of the area and any existing equipment
+
+If you don&#x27;t have all of that to hand, don&#x27;t worry. We can pick it up when we speak.
+
+Your reference is L-2601.
+
+Best wishes,
+The sales team
+Tarnwick Climate Services
+0113 000 0000</pre></div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">07:55</span>
+    <span class="subj"><b>Website contact form</b><br><span class="muted">New website enquiry</span></span>
+    <span class="chip" style="--c:#0f6b57">New enquiry</span>
+    <span class="to">→ <b>Marek Zielinski</b><br><span class="muted">L-2602</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From noreply@tarnwick-climate.co.uk</div>
+        <pre>Name: Tom Bradley
+Company: Bradley Joinery Ltd
+Email: tom@bradleyjoinery.co.uk
+Phone: 07700 900456
+Message: Our workshop extraction and ventilation isn&#x27;t coping since we added two new machines. Unit 7, Canal Wharf, Wakefield. Need something sorted in the new year.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Ventilation work</p><ul><li>Lead L-2602 created in the job system, linked to existing customer C-0981</li><li>Acknowledgement sent to tom@bradleyjoinery.co.uk after 2 min, asking for 3 missing details</li><li>Teams message and email to Marek Zielinski with a short summary and a link to the lead</li><li>First contact due by Wed 09 Dec 07:55. Callum is told if it&#x27;s missed</li></ul>
+        <p class="muted small">Existing customer: C-0981 Bradley Joinery Ltd · Rough value: £8,000 · Confidence: 85%</p></div>
+    </div><div class="ack"><div class="ack-h">Email sent to the customer · We&#x27;ve received your enquiry (L-2602)</div><pre>Hi Tom,
+
+Thanks for getting in touch with Tarnwick Climate Services. We&#x27;ve got your enquiry and Marek Zielinski will be looking after it. Marek will call or email you within one working day.
+
+So we can give you an accurate price, it would help if you could reply with:
+  - The site address (including postcode)
+  - A few photos of the area and any existing equipment
+  - Whether a site visit is possible, and any access times
+
+If you don&#x27;t have all of that to hand, don&#x27;t worry. We can pick it up when we speak.
+
+Your reference is L-2602.
+
+Best wishes,
+The sales team
+Tarnwick Climate Services
+0113 000 0000</pre></div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">08:03</span>
+    <span class="subj"><b>Climate Supplies Direct</b><br><span class="muted">WINTER SALE: 20% off split units this week only</span></span>
+    <span class="chip" style="--c:#7a7a7a">Supplier marketing</span>
+    <span class="to">→ <b>Suppliers folder</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From offers@climatesuppliesdirect.com</div>
+        <pre>Don&#x27;t miss out! Stock up on wall-mounted split units, condensers and copper pipe. Use code WINTER20. Unsubscribe here.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Supplier marketing, filed away</p><ul><li>Moved to the Suppliers folder. Nobody is notified</li></ul>
+        <p class="muted small">Confidence: 90%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">08:10</span>
+    <span class="subj"><b>Reception</b><br><span class="muted">Phone message - boiler replacement</span></span>
+    <span class="chip" style="--c:#0f6b57">New enquiry</span>
+    <span class="to">→ <b>Marek Zielinski</b><br><span class="muted">L-2603</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From reception@tarnwick-climate.co.uk</div>
+        <pre>Phone message taken 08:05. Caller: Gareth Lloyd, facilities at Harrogate Grammar Academy Trust. Wants a quote to replace two commercial boilers and controls across their sports hall and main block before summer. Big site. Call back on 01423 555 0199. Said they&#x27;ve had quotes before but nobody came back to them.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Heating work</p><ul><li>Lead L-2603 created in the job system (new customer)</li><li>No email address, so Marek gets a Teams alert to phone 01423 555 0199 back within the hour</li><li>Teams message and email to Marek Zielinski with a short summary and a link to the lead</li><li>First contact due by Wed 09 Dec 08:10. Callum is told if it&#x27;s missed</li><li>Marked high priority because of its likely size, so Callum is copied in</li></ul>
+        <p class="muted small">Rough value: £60,000 · Confidence: 85%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">08:21</span>
+    <span class="subj"><b>Linda Moore</b><br><span class="muted">Re: annual service - still waiting</span></span>
+    <span class="chip" style="--c:#b26a00">Service request</span>
+    <span class="to">→ <b>Service Desk</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From linda.moore@aireviewoffices.co.uk</div>
+        <pre>Hello, our annual air con service was due in November and nobody has been out yet. Can you let me know when the engineer is booked? Aire View Offices, Leeds.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Existing customer asking about a service or repair</p><ul><li>Forwarded to the service desk with the customer record for Aire View Offices attached</li></ul>
+        <p class="muted small">Existing customer: C-1042 Aire View Offices · Confidence: 80%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">08:40</span>
+    <span class="subj"><b>Contracts Finder Alerts</b><br><span class="muted">New tender alert: HVAC maintenance framework - Calderdale</span></span>
+    <span class="chip" style="--c:#6a4fb0">Tender alert</span>
+    <span class="to">→ <b>Callum&#x27;s tender digest</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From alerts@tenderfeed.co.uk</div>
+        <pre>A new opportunity matching your keywords &#x27;HVAC&#x27; has been published. Deadline 15 January. Log in to view documents.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Tender alert, goes into Callum&#x27;s Friday digest</p><ul><li>Saved for Callum&#x27;s Friday tender digest</li></ul>
+        <p class="muted small">Confidence: 95%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">09:02</span>
+    <span class="subj"><b>Jamie Kerr</b><br><span class="muted">Apprentice engineer application</span></span>
+    <span class="chip" style="--c:#7a7a7a">Job applicant</span>
+    <span class="to">→ <b>Office team</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From jamie.kerr88@gmail.com</div>
+        <pre>Hi, I&#x27;m looking for an apprenticeship as an HVAC engineer and have attached my CV. I&#x27;m in my second year at Leeds College of Building.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Job applicant, passed to the office team</p><ul><li>Forwarded to the office team</li></ul>
+        <p class="muted small">Confidence: 90%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">09:15</span>
+    <span class="subj"><b>Website contact form</b><br><span class="muted">New website enquiry</span></span>
+    <span class="chip" style="--c:#0f6b57">New enquiry</span>
+    <span class="to">→ <b>Jo Parfitt</b><br><span class="muted">L-2604</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From noreply@tarnwick-climate.co.uk</div>
+        <pre>Name: Sophie Turner
+Company: The Little Bean Cafe
+Email: sophie@littlebeancafe.co.uk
+Phone: 07700 900789
+Message: Small cafe in Ilkley, the shop floor gets really hot in summer. Would a single wall unit work? Just after a rough price really.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Looks like a small job (about £2,500), so it goes to small works</p><ul><li>Lead L-2604 created in the job system (new customer)</li><li>Acknowledgement sent to sophie@littlebeancafe.co.uk after 2 min, asking for 4 missing details</li><li>Teams message and email to Jo Parfitt with a short summary and a link to the lead</li><li>First contact due by Wed 09 Dec 09:15. Callum is told if it&#x27;s missed</li></ul>
+        <p class="muted small">Rough value: £2,500 · Confidence: 85%</p></div>
+    </div><div class="ack"><div class="ack-h">Email sent to the customer · We&#x27;ve received your enquiry (L-2604)</div><pre>Hi Sophie,
+
+Thanks for getting in touch with Tarnwick Climate Services. We&#x27;ve got your enquiry and Jo Parfitt will be looking after it. Jo will call or email you within one working day.
+
+So we can give you an accurate price, it would help if you could reply with:
+  - The site address (including postcode)
+  - What is installed at the moment, if anything
+  - A few photos of the area and any existing equipment
+  - Whether a site visit is possible, and any access times
+
+If you don&#x27;t have all of that to hand, don&#x27;t worry. We can pick it up when we speak.
+
+Your reference is L-2604.
+
+Best wishes,
+The sales team
+Tarnwick Climate Services
+0113 000 0000</pre></div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">09:30</span>
+    <span class="subj"><b>Mark Ellison</b><br><span class="muted">Design and build - new office fit out Sheffield</span></span>
+    <span class="chip" style="--c:#0f6b57">New enquiry</span>
+    <span class="to">→ <b>Marek Zielinski</b><br><span class="muted">L-2605</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From m.ellison@ellisonproperty.co.uk</div>
+        <pre>We&#x27;re refurbishing a 3-storey 2,400 sq m office building in Sheffield city centre (S1). Looking for a design and build contractor for full HVAC: heating, ventilation with heat recovery and comfort cooling. Programme starts on site April. Drawings available. Please confirm if you can tender by 9 January.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Design and build work</p><ul><li>Lead L-2605 created in the job system (new customer)</li><li>Acknowledgement sent to m.ellison@ellisonproperty.co.uk after 2 min, asking for 4 missing details</li><li>Teams message and email to Marek Zielinski with a short summary and a link to the lead</li><li>First contact due by Wed 09 Dec 09:30. Callum is told if it&#x27;s missed</li><li>Marked high priority because of its likely size, so Callum is copied in</li></ul>
+        <p class="muted small">Rough value: £250,000 · Confidence: 85%</p></div>
+    </div><div class="ack"><div class="ack-h">Email sent to the customer · We&#x27;ve received your enquiry (L-2605)</div><pre>Hi Mark,
+
+Thanks for getting in touch with Tarnwick Climate Services. We&#x27;ve got your enquiry and Marek Zielinski will be looking after it. Marek will call or email you within one working day.
+
+So we can give you an accurate price, it would help if you could reply with:
+  - The site address (including postcode)
+  - What is installed at the moment, if anything
+  - A few photos of the area and any existing equipment
+  - Whether a site visit is possible, and any access times
+
+If you don&#x27;t have all of that to hand, don&#x27;t worry. We can pick it up when we speak.
+
+Your reference is L-2605.
+
+Best wishes,
+The sales team
+Tarnwick Climate Services
+0113 000 0000</pre></div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">09:48</span>
+    <span class="subj"><b>Reception</b><br><span class="muted">Phone message</span></span>
+    <span class="chip" style="--c:#b26a00">Service request</span>
+    <span class="to">→ <b>Service Desk</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From reception@tarnwick-climate.co.uk</div>
+        <pre>Phone message 09:45. Caller: Dave from York Car Sales. Their server room is overheating, AC unit not cooling. They want someone out. 01904 555 0142.</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Existing customer asking about a service or repair</p><ul><li>Forwarded to the service desk with the customer record for York Car Sales attached</li></ul>
+        <p class="muted small">Existing customer: C-1107 York Car Sales · Confidence: 80%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">10:12</span>
+    <span class="subj"><b>Priya Shah</b><br><span class="muted">Re: We&#x27;ve received your enquiry (L-2601)</span></span>
+    <span class="chip" style="--c:#2f6fb0">Reply to a lead</span>
+    <span class="to">→ <b>Dana Whitlock</b><br><span class="muted">L-2601</span></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From priya.shah@northgatedental.co.uk</div>
+        <pre>Thanks for the quick reply! Photos of the rooms attached. There&#x27;s nothing installed at the moment, it was an open-plan office before.</pre><span class="att">📎 room1.jpg</span><span class="att">📎 room2.jpg</span><span class="att">📎 reception.jpg</span></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Reply about existing lead L-2601</p><ul><li>Added to lead L-2601 in the job system (with attachments)</li><li>Dana Whitlock told the customer has replied</li></ul>
+        <p class="muted small">Confidence: 100%</p></div>
+    </div>
+  </div>
+</details>
+<details class="card">
+  <summary>
+    <span class="time">10:30</span>
+    <span class="subj"><b>Ben Hartley</b><br><span class="muted">Quick question</span></span>
+    <span class="chip" style="--c:#b3261e">Needs a human</span>
+    <span class="to">→ <b>Needs a human</b></span>
+  </summary>
+  <div class="body">
+    <div class="cols">
+      <div><div class="h">Original email</div><div class="muted small">From ben.hartley@outlook.com</div>
+        <pre>Hi, do you cover Scarborough? Cheers, Ben</pre></div>
+      <div><div class="h">What the automation did</div>
+        <p class="why">Not confident enough (40%), so a person checks it</p><ul><li>Moved to &#x27;Needs a human&#x27; and the office team is alerted. It still needs a reply within 60 minutes</li></ul>
+        <p class="muted small">Confidence: 40%</p></div>
+    </div>
+  </div>
+</details>
+<h2>Follow-up check: Wednesday 09:00</h2>
+<p class="hint">Runs every 30 minutes. If nobody has contacted a customer within 4 hours the estimator gets a reminder, and after 24 hours Callum is told. This is the step that would have saved the £40k job.</p>
+<table><tr><th>Lead</th><th>Owner</th><th>Status</th><th>Detail</th></tr><tr><td>L-2601</td><td>Dana Whitlock</td><td><span class="chip" style="--c:#0f6b57">Contacted</span></td><td>Contacted after 3.6 hours</td></tr><tr><td>L-2602</td><td>Marek Zielinski</td><td><span class="chip" style="--c:#b3261e">Escalated to Callum</span></td><td>No contact after 25.1 hours, so Callum has been told</td></tr><tr><td>L-2603</td><td>Marek Zielinski</td><td><span class="chip" style="--c:#0f6b57">Contacted</span></td><td>Contacted after 0.7 hours</td></tr><tr><td>L-2604</td><td>Jo Parfitt</td><td><span class="chip" style="--c:#0f6b57">Contacted</span></td><td>Contacted after 4.8 hours</td></tr><tr><td>L-2605</td><td>Marek Zielinski</td><td><span class="chip" style="--c:#b26a00">Reminder sent</span></td><td>No contact after 23.5 hours, so Marek got a reminder</td></tr></table>
+<p class="muted small" style="margin-top:28px">Prototype by Sai Kiran Reddy Pullamgari · rule-based classifier, no API key · generated 08 Dec 2026 13:30</p>
+</div></body></html>

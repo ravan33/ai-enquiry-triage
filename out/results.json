@@ -1,0 +1,516 @@
+[
+  {
+    "email_id": "m01",
+    "received": "2026-12-08T07:42:00",
+    "sender": "priya.shah@northgatedental.co.uk",
+    "subject": "Air con for our new surgery",
+    "category": "new_enquiry",
+    "confidence": 0.85,
+    "owner": "dana",
+    "reason": "Air conditioning work",
+    "lead_id": "L-2601",
+    "existing_customer": null,
+    "ack_to": "priya.shah@northgatedental.co.uk",
+    "ack_minutes": 2,
+    "actions": [
+      "Lead L-2601 created in the job system (new customer)",
+      "Acknowledgement sent to priya.shah@northgatedental.co.uk after 2 min, asking for 2 missing details",
+      "Teams message and email to Dana Whitlock with a short summary and a link to the lead",
+      "First contact due by Wed 09 Dec 07:42. Callum is told if it's missed"
+    ],
+    "decision": {
+      "category": "new_enquiry",
+      "work_type": "air_conditioning",
+      "estimated_value_gbp": 15000,
+      "urgency": "normal",
+      "summary": "Hi, we are opening a new dental surgery on Kirkstall Road, Leeds LS4 2AB and need air conditioning in 4 treatment rooms and reception",
+      "extracted": {
+        "contact_name": "Priya Shah",
+        "company": null,
+        "email": "priya.shah@northgatedental.co.uk",
+        "phone": "0113 496 0123",
+        "site_address": "Kirkstall Road, Leeds LS4 2AB",
+        "premises_type": "dental surgery",
+        "current_installation": null,
+        "photos": false,
+        "timescale": "before we open in march",
+        "site_visit": "Requested"
+      },
+      "confidence": 0.85,
+      "reasoning": "Customer asking about new work",
+      "source": "rules"
+    },
+    "ack": {
+      "to": "priya.shah@northgatedental.co.uk",
+      "subject": "We've received your enquiry (L-2601)",
+      "body": "Hi Priya,\n\nThanks for getting in touch with Tarnwick Climate Services. We've got your enquiry and Dana Whitlock will be looking after it. Dana will call or email you within one working day.\n\nSo we can give you an accurate price, it would help if you could reply with:\n  - What is installed at the moment, if anything\n  - A few photos of the area and any existing equipment\n\nIf you don't have all of that to hand, don't worry. We can pick it up when we speak.\n\nYour reference is L-2601.\n\nBest wishes,\nThe sales team\nTarnwick Climate Services\n0113 000 0000",
+      "missing": [
+        "What is installed at the moment, if anything",
+        "A few photos of the area and any existing equipment"
+      ]
+    }
+  },
+  {
+    "email_id": "m02",
+    "received": "2026-12-08T07:55:00",
+    "sender": "noreply@tarnwick-climate.co.uk",
+    "subject": "New website enquiry",
+    "category": "new_enquiry",
+    "confidence": 0.85,
+    "owner": "marek",
+    "reason": "Ventilation work",
+    "lead_id": "L-2602",
+    "existing_customer": "C-0981 Bradley Joinery Ltd",
+    "ack_to": "tom@bradleyjoinery.co.uk",
+    "ack_minutes": 2,
+    "actions": [
+      "Lead L-2602 created in the job system, linked to existing customer C-0981",
+      "Acknowledgement sent to tom@bradleyjoinery.co.uk after 2 min, asking for 3 missing details",
+      "Teams message and email to Marek Zielinski with a short summary and a link to the lead",
+      "First contact due by Wed 09 Dec 07:55. Callum is told if it's missed"
+    ],
+    "decision": {
+      "category": "new_enquiry",
+      "work_type": "ventilation",
+      "estimated_value_gbp": 8000,
+      "urgency": "normal",
+      "summary": "Our workshop extraction and ventilation isn't coping since we added two new machines",
+      "extracted": {
+        "contact_name": "Tom Bradley",
+        "company": "Bradley Joinery Ltd",
+        "email": "tom@bradleyjoinery.co.uk",
+        "phone": "07700 900456",
+        "site_address": "Wakefield (partial)",
+        "premises_type": "workshop",
+        "current_installation": "Mentioned (see message)",
+        "photos": false,
+        "timescale": "new year",
+        "site_visit": null
+      },
+      "confidence": 0.85,
+      "reasoning": "Customer asking about new work",
+      "source": "rules"
+    },
+    "ack": {
+      "to": "tom@bradleyjoinery.co.uk",
+      "subject": "We've received your enquiry (L-2602)",
+      "body": "Hi Tom,\n\nThanks for getting in touch with Tarnwick Climate Services. We've got your enquiry and Marek Zielinski will be looking after it. Marek will call or email you within one working day.\n\nSo we can give you an accurate price, it would help if you could reply with:\n  - The site address (including postcode)\n  - A few photos of the area and any existing equipment\n  - Whether a site visit is possible, and any access times\n\nIf you don't have all of that to hand, don't worry. We can pick it up when we speak.\n\nYour reference is L-2602.\n\nBest wishes,\nThe sales team\nTarnwick Climate Services\n0113 000 0000",
+      "missing": [
+        "The site address (including postcode)",
+        "A few photos of the area and any existing equipment",
+        "Whether a site visit is possible, and any access times"
+      ]
+    }
+  },
+  {
+    "email_id": "m03",
+    "received": "2026-12-08T08:03:00",
+    "sender": "offers@climatesuppliesdirect.com",
+    "subject": "WINTER SALE: 20% off split units this week only",
+    "category": "supplier_marketing",
+    "confidence": 0.9,
+    "owner": "archive",
+    "reason": "Supplier marketing, filed away",
+    "lead_id": null,
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Moved to the Suppliers folder. Nobody is notified"
+    ],
+    "decision": {
+      "category": "supplier_marketing",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "normal",
+      "summary": "WINTER SALE: 20% off split units this week only",
+      "extracted": {
+        "contact_name": "Climate Supplies Direct",
+        "company": null,
+        "email": "offers@climatesuppliesdirect.com",
+        "phone": null,
+        "site_address": null,
+        "premises_type": null,
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.9,
+      "reasoning": "Marketing language and an unsubscribe link",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m04",
+    "received": "2026-12-08T08:10:00",
+    "sender": "reception@tarnwick-climate.co.uk",
+    "subject": "Phone message - boiler replacement",
+    "category": "new_enquiry",
+    "confidence": 0.85,
+    "owner": "marek",
+    "reason": "Heating work",
+    "lead_id": "L-2603",
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Lead L-2603 created in the job system (new customer)",
+      "No email address, so Marek gets a Teams alert to phone 01423 555 0199 back within the hour",
+      "Teams message and email to Marek Zielinski with a short summary and a link to the lead",
+      "First contact due by Wed 09 Dec 08:10. Callum is told if it's missed",
+      "Marked high priority because of its likely size, so Callum is copied in"
+    ],
+    "decision": {
+      "category": "new_enquiry",
+      "work_type": "heating",
+      "estimated_value_gbp": 60000,
+      "urgency": "high",
+      "summary": "Phone message taken 08:05",
+      "extracted": {
+        "contact_name": "Gareth Lloyd",
+        "company": "Harrogate Grammar Academy Trust",
+        "email": null,
+        "phone": "01423 555 0199",
+        "site_address": "Harrogate (partial)",
+        "premises_type": "academy",
+        "current_installation": "Mentioned (see message)",
+        "photos": false,
+        "timescale": "before summer",
+        "site_visit": null
+      },
+      "confidence": 0.85,
+      "reasoning": "Customer asking about new work",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m05",
+    "received": "2026-12-08T08:21:00",
+    "sender": "linda.moore@aireviewoffices.co.uk",
+    "subject": "Re: annual service - still waiting",
+    "category": "service_request",
+    "confidence": 0.8,
+    "owner": "service_desk",
+    "reason": "Existing customer asking about a service or repair",
+    "lead_id": null,
+    "existing_customer": "C-1042 Aire View Offices",
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Forwarded to the service desk with the customer record for Aire View Offices attached"
+    ],
+    "decision": {
+      "category": "service_request",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "normal",
+      "summary": "Re: annual service - still waiting",
+      "extracted": {
+        "contact_name": "Linda Moore",
+        "company": null,
+        "email": "linda.moore@aireviewoffices.co.uk",
+        "phone": null,
+        "site_address": "Leeds (partial)",
+        "premises_type": "office",
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.8,
+      "reasoning": "Chasing a visit or reporting a fault",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m06",
+    "received": "2026-12-08T08:40:00",
+    "sender": "alerts@tenderfeed.co.uk",
+    "subject": "New tender alert: HVAC maintenance framework - Calderdale",
+    "category": "tender_alert",
+    "confidence": 0.95,
+    "owner": "callum_digest",
+    "reason": "Tender alert, goes into Callum's Friday digest",
+    "lead_id": null,
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Saved for Callum's Friday tender digest"
+    ],
+    "decision": {
+      "category": "tender_alert",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "normal",
+      "summary": "New tender alert: HVAC maintenance framework - Calderdale",
+      "extracted": {
+        "contact_name": "Contracts Finder Alerts",
+        "company": null,
+        "email": "alerts@tenderfeed.co.uk",
+        "phone": null,
+        "site_address": null,
+        "premises_type": null,
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.95,
+      "reasoning": "Automated tender portal alert",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m07",
+    "received": "2026-12-08T09:02:00",
+    "sender": "jamie.kerr88@gmail.com",
+    "subject": "Apprentice engineer application",
+    "category": "job_applicant",
+    "confidence": 0.9,
+    "owner": "office",
+    "reason": "Job applicant, passed to the office team",
+    "lead_id": null,
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Forwarded to the office team"
+    ],
+    "decision": {
+      "category": "job_applicant",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "normal",
+      "summary": "Apprentice engineer application",
+      "extracted": {
+        "contact_name": "Jamie Kerr",
+        "company": null,
+        "email": "jamie.kerr88@gmail.com",
+        "phone": null,
+        "site_address": "Leeds (partial)",
+        "premises_type": null,
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.9,
+      "reasoning": "Mentions a CV or apprenticeship",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m08",
+    "received": "2026-12-08T09:15:00",
+    "sender": "noreply@tarnwick-climate.co.uk",
+    "subject": "New website enquiry",
+    "category": "new_enquiry",
+    "confidence": 0.85,
+    "owner": "jo",
+    "reason": "Looks like a small job (about \u00a32,500), so it goes to small works",
+    "lead_id": "L-2604",
+    "existing_customer": null,
+    "ack_to": "sophie@littlebeancafe.co.uk",
+    "ack_minutes": 2,
+    "actions": [
+      "Lead L-2604 created in the job system (new customer)",
+      "Acknowledgement sent to sophie@littlebeancafe.co.uk after 2 min, asking for 4 missing details",
+      "Teams message and email to Jo Parfitt with a short summary and a link to the lead",
+      "First contact due by Wed 09 Dec 09:15. Callum is told if it's missed"
+    ],
+    "decision": {
+      "category": "new_enquiry",
+      "work_type": "air_conditioning",
+      "estimated_value_gbp": 2500,
+      "urgency": "normal",
+      "summary": "Small cafe in Ilkley, the shop floor gets really hot in summer",
+      "extracted": {
+        "contact_name": "Sophie Turner",
+        "company": "The Little Bean Cafe",
+        "email": "sophie@littlebeancafe.co.uk",
+        "phone": "07700 900789",
+        "site_address": "Ilkley (partial)",
+        "premises_type": "cafe",
+        "current_installation": null,
+        "photos": false,
+        "timescale": "summer",
+        "site_visit": null
+      },
+      "confidence": 0.85,
+      "reasoning": "Customer asking about new work",
+      "source": "rules"
+    },
+    "ack": {
+      "to": "sophie@littlebeancafe.co.uk",
+      "subject": "We've received your enquiry (L-2604)",
+      "body": "Hi Sophie,\n\nThanks for getting in touch with Tarnwick Climate Services. We've got your enquiry and Jo Parfitt will be looking after it. Jo will call or email you within one working day.\n\nSo we can give you an accurate price, it would help if you could reply with:\n  - The site address (including postcode)\n  - What is installed at the moment, if anything\n  - A few photos of the area and any existing equipment\n  - Whether a site visit is possible, and any access times\n\nIf you don't have all of that to hand, don't worry. We can pick it up when we speak.\n\nYour reference is L-2604.\n\nBest wishes,\nThe sales team\nTarnwick Climate Services\n0113 000 0000",
+      "missing": [
+        "The site address (including postcode)",
+        "What is installed at the moment, if anything",
+        "A few photos of the area and any existing equipment",
+        "Whether a site visit is possible, and any access times"
+      ]
+    }
+  },
+  {
+    "email_id": "m09",
+    "received": "2026-12-08T09:30:00",
+    "sender": "m.ellison@ellisonproperty.co.uk",
+    "subject": "Design and build - new office fit out Sheffield",
+    "category": "new_enquiry",
+    "confidence": 0.85,
+    "owner": "marek",
+    "reason": "Design and build work",
+    "lead_id": "L-2605",
+    "existing_customer": null,
+    "ack_to": "m.ellison@ellisonproperty.co.uk",
+    "ack_minutes": 2,
+    "actions": [
+      "Lead L-2605 created in the job system (new customer)",
+      "Acknowledgement sent to m.ellison@ellisonproperty.co.uk after 2 min, asking for 4 missing details",
+      "Teams message and email to Marek Zielinski with a short summary and a link to the lead",
+      "First contact due by Wed 09 Dec 09:30. Callum is told if it's missed",
+      "Marked high priority because of its likely size, so Callum is copied in"
+    ],
+    "decision": {
+      "category": "new_enquiry",
+      "work_type": "design_and_build",
+      "estimated_value_gbp": 250000,
+      "urgency": "high",
+      "summary": "We're refurbishing a 3-storey 2,400 sq m office building in Sheffield city centre (S1)",
+      "extracted": {
+        "contact_name": "Mark Ellison",
+        "company": null,
+        "email": "m.ellison@ellisonproperty.co.uk",
+        "phone": null,
+        "site_address": "S1 Sheffield (partial)",
+        "premises_type": "office",
+        "current_installation": null,
+        "photos": false,
+        "timescale": "april",
+        "site_visit": null
+      },
+      "confidence": 0.85,
+      "reasoning": "Customer asking about new work",
+      "source": "rules"
+    },
+    "ack": {
+      "to": "m.ellison@ellisonproperty.co.uk",
+      "subject": "We've received your enquiry (L-2605)",
+      "body": "Hi Mark,\n\nThanks for getting in touch with Tarnwick Climate Services. We've got your enquiry and Marek Zielinski will be looking after it. Marek will call or email you within one working day.\n\nSo we can give you an accurate price, it would help if you could reply with:\n  - The site address (including postcode)\n  - What is installed at the moment, if anything\n  - A few photos of the area and any existing equipment\n  - Whether a site visit is possible, and any access times\n\nIf you don't have all of that to hand, don't worry. We can pick it up when we speak.\n\nYour reference is L-2605.\n\nBest wishes,\nThe sales team\nTarnwick Climate Services\n0113 000 0000",
+      "missing": [
+        "The site address (including postcode)",
+        "What is installed at the moment, if anything",
+        "A few photos of the area and any existing equipment",
+        "Whether a site visit is possible, and any access times"
+      ]
+    }
+  },
+  {
+    "email_id": "m10",
+    "received": "2026-12-08T09:48:00",
+    "sender": "reception@tarnwick-climate.co.uk",
+    "subject": "Phone message",
+    "category": "service_request",
+    "confidence": 0.8,
+    "owner": "service_desk",
+    "reason": "Existing customer asking about a service or repair",
+    "lead_id": null,
+    "existing_customer": "C-1107 York Car Sales",
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Forwarded to the service desk with the customer record for York Car Sales attached"
+    ],
+    "decision": {
+      "category": "service_request",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "high",
+      "summary": "Phone message",
+      "extracted": {
+        "contact_name": "Dave",
+        "company": "York Car Sales",
+        "email": null,
+        "phone": "01904 555 0142",
+        "site_address": "York (partial)",
+        "premises_type": null,
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.8,
+      "reasoning": "Chasing a visit or reporting a fault",
+      "source": "rules"
+    },
+    "ack": null
+  },
+  {
+    "email_id": "m11",
+    "received": "2026-12-08T10:12:00",
+    "sender": "priya.shah@northgatedental.co.uk",
+    "subject": "Re: We've received your enquiry (L-2601)",
+    "category": "lead_update",
+    "confidence": 1.0,
+    "owner": "dana",
+    "reason": "Reply about existing lead L-2601",
+    "lead_id": "L-2601",
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Added to lead L-2601 in the job system (with attachments)",
+      "Dana Whitlock told the customer has replied"
+    ],
+    "decision": null,
+    "ack": null
+  },
+  {
+    "email_id": "m12",
+    "received": "2026-12-08T10:30:00",
+    "sender": "ben.hartley@outlook.com",
+    "subject": "Quick question",
+    "category": "other",
+    "confidence": 0.4,
+    "owner": "review",
+    "reason": "Not confident enough (40%), so a person checks it",
+    "lead_id": null,
+    "existing_customer": null,
+    "ack_to": null,
+    "ack_minutes": null,
+    "actions": [
+      "Moved to 'Needs a human' and the office team is alerted. It still needs a reply within 60 minutes"
+    ],
+    "decision": {
+      "category": "other",
+      "work_type": "unknown",
+      "estimated_value_gbp": null,
+      "urgency": "normal",
+      "summary": "Quick question",
+      "extracted": {
+        "contact_name": "Ben Hartley",
+        "company": null,
+        "email": "ben.hartley@outlook.com",
+        "phone": null,
+        "site_address": null,
+        "premises_type": null,
+        "current_installation": null,
+        "photos": false,
+        "timescale": null,
+        "site_visit": null
+      },
+      "confidence": 0.4,
+      "reasoning": "Could not tell what this is",
+      "source": "rules"
+    },
+    "ack": null
+  }
+]
