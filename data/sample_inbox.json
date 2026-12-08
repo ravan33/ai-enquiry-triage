@@ -1,0 +1,103 @@
+[
+  {
+    "id": "m01",
+    "received": "2026-12-08T07:42:00",
+    "from_name": "Priya Shah",
+    "from_email": "priya.shah@northgatedental.co.uk",
+    "subject": "Air con for our new surgery",
+    "body": "Hi, we are opening a new dental surgery on Kirkstall Road, Leeds LS4 2AB and need air conditioning in 4 treatment rooms and reception. Ground floor of a converted office. We'd like it fitted before we open in March. Could someone come and look? Thanks, Priya Shah, Practice Manager, 0113 496 0123"
+  },
+  {
+    "id": "m02",
+    "received": "2026-12-08T07:55:00",
+    "from_name": "Website contact form",
+    "from_email": "noreply@tarnwick-climate.co.uk",
+    "subject": "New website enquiry",
+    "body": "Name: Tom Bradley\nCompany: Bradley Joinery Ltd\nEmail: tom@bradleyjoinery.co.uk\nPhone: 07700 900456\nMessage: Our workshop extraction and ventilation isn't coping since we added two new machines. Unit 7, Canal Wharf, Wakefield. Need something sorted in the new year."
+  },
+  {
+    "id": "m03",
+    "received": "2026-12-08T08:03:00",
+    "from_name": "Climate Supplies Direct",
+    "from_email": "offers@climatesuppliesdirect.com",
+    "subject": "WINTER SALE: 20% off split units this week only",
+    "body": "Don't miss out! Stock up on wall-mounted split units, condensers and copper pipe. Use code WINTER20. Unsubscribe here."
+  },
+  {
+    "id": "m04",
+    "received": "2026-12-08T08:10:00",
+    "from_name": "Reception",
+    "from_email": "reception@tarnwick-climate.co.uk",
+    "subject": "Phone message - boiler replacement",
+    "body": "Phone message taken 08:05. Caller: Gareth Lloyd, facilities at Harrogate Grammar Academy Trust. Wants a quote to replace two commercial boilers and controls across their sports hall and main block before summer. Big site. Call back on 01423 555 0199. Said they've had quotes before but nobody came back to them."
+  },
+  {
+    "id": "m05",
+    "received": "2026-12-08T08:21:00",
+    "from_name": "Linda Moore",
+    "from_email": "linda.moore@aireviewoffices.co.uk",
+    "subject": "Re: annual service - still waiting",
+    "body": "Hello, our annual air con service was due in November and nobody has been out yet. Can you let me know when the engineer is booked? Aire View Offices, Leeds."
+  },
+  {
+    "id": "m06",
+    "received": "2026-12-08T08:40:00",
+    "from_name": "Contracts Finder Alerts",
+    "from_email": "alerts@tenderfeed.co.uk",
+    "subject": "New tender alert: HVAC maintenance framework - Calderdale",
+    "body": "A new opportunity matching your keywords 'HVAC' has been published. Deadline 15 January. Log in to view documents."
+  },
+  {
+    "id": "m07",
+    "received": "2026-12-08T09:02:00",
+    "from_name": "Jamie Kerr",
+    "from_email": "jamie.kerr88@gmail.com",
+    "subject": "Apprentice engineer application",
+    "body": "Hi, I'm looking for an apprenticeship as an HVAC engineer and have attached my CV. I'm in my second year at Leeds College of Building."
+  },
+  {
+    "id": "m08",
+    "received": "2026-12-08T09:15:00",
+    "from_name": "Website contact form",
+    "from_email": "noreply@tarnwick-climate.co.uk",
+    "subject": "New website enquiry",
+    "body": "Name: Sophie Turner\nCompany: The Little Bean Cafe\nEmail: sophie@littlebeancafe.co.uk\nPhone: 07700 900789\nMessage: Small cafe in Ilkley, the shop floor gets really hot in summer. Would a single wall unit work? Just after a rough price really."
+  },
+  {
+    "id": "m09",
+    "received": "2026-12-08T09:30:00",
+    "from_name": "Mark Ellison",
+    "from_email": "m.ellison@ellisonproperty.co.uk",
+    "subject": "Design and build - new office fit out Sheffield",
+    "body": "We're refurbishing a 3-storey 2,400 sq m office building in Sheffield city centre (S1). Looking for a design and build contractor for full HVAC: heating, ventilation with heat recovery and comfort cooling. Programme starts on site April. Drawings available. Please confirm if you can tender by 9 January."
+  },
+  {
+    "id": "m10",
+    "received": "2026-12-08T09:48:00",
+    "from_name": "Reception",
+    "from_email": "reception@tarnwick-climate.co.uk",
+    "subject": "Phone message",
+    "body": "Phone message 09:45. Caller: Dave from York Car Sales. Their server room is overheating, AC unit not cooling. They want someone out. 01904 555 0142."
+  },
+  {
+    "id": "m11",
+    "received": "2026-12-08T10:12:00",
+    "from_name": "Priya Shah",
+    "from_email": "priya.shah@northgatedental.co.uk",
+    "subject": "Re: We've received your enquiry (L-2601)",
+    "body": "Thanks for the quick reply! Photos of the rooms attached. There's nothing installed at the moment, it was an open-plan office before.",
+    "attachments": [
+      "room1.jpg",
+      "room2.jpg",
+      "reception.jpg"
+    ]
+  },
+  {
+    "id": "m12",
+    "received": "2026-12-08T10:30:00",
+    "from_name": "Ben Hartley",
+    "from_email": "ben.hartley@outlook.com",
+    "subject": "Quick question",
+    "body": "Hi, do you cover Scarborough? Cheers, Ben"
+  }
+]

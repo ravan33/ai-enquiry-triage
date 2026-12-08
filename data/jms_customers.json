@@ -1,0 +1,5 @@
+[
+  {"customer_id": "C-1042", "name": "Aire View Offices", "email_domain": "aireviewoffices.co.uk", "sites": ["Aire View House, Wellington St, Leeds LS1"], "has_service_contract": true},
+  {"customer_id": "C-1107", "name": "York Car Sales", "email_domain": "yorkcarsales.co.uk", "phone": "01904 555 0142", "sites": ["Clifton Moor, York YO30"], "has_service_contract": true},
+  {"customer_id": "C-0981", "name": "Bradley Joinery Ltd", "email_domain": "bradleyjoinery.co.uk", "sites": ["Unit 7, Canal Wharf, Wakefield WF1"], "has_service_contract": false}
+]
