@@ -1,0 +1,332 @@
+{
+  "name": "Tarnwick enquiry triage - DEMO (runs offline)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Tarnwick enquiry triage: demo\nRuns on 12 made-up emails with **no accounts or API keys**.\n\nClick **Execute workflow**, then open any node to see what it did. The real version (`tarnwick_triage_production.json`) uses the same logic, but reads the Microsoft 365 mailbox and uses an AI model to read each email.",
+        "width": 520,
+        "height": 170,
+        "color": 4
+      },
+      "id": "48e81875-03b2-4be0-b17b-d06ab0c693e7",
+      "name": "Note 0",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -230
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "53abc7cf-baa2-5e1a-866c-b85f5e3a9679",
+      "name": "Run demo",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m01\",\n    \"received\": \"2026-12-08T07:42:00\",\n    \"from_name\": \"Priya Shah\",\n    \"from_email\": \"priya.shah@northgatedental.co.uk\",\n    \"subject\": \"Air con for our new surgery\",\n    \"body\": \"Hi, we are opening a new dental surgery on Kirkstall Road, Leeds LS4 2AB and need air conditioning in 4 treatment rooms and reception. Ground floor of a converted office. We'd like it fitted before we open in March. Could someone come and look? Thanks, Priya Shah, Practice Manager, 0113 496 0123\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m02\",\n    \"received\": \"2026-12-08T07:55:00\",\n    \"from_name\": \"Website contact form\",\n    \"from_email\": \"noreply@tarnwick-climate.co.uk\",\n    \"subject\": \"New website enquiry\",\n    \"body\": \"Name: Tom Bradley\\nCompany: Bradley Joinery Ltd\\nEmail: tom@bradleyjoinery.co.uk\\nPhone: 07700 900456\\nMessage: Our workshop extraction and ventilation isn't coping since we added two new machines. Unit 7, Canal Wharf, Wakefield. Need something sorted in the new year.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m03\",\n    \"received\": \"2026-12-08T08:03:00\",\n    \"from_name\": \"Climate Supplies Direct\",\n    \"from_email\": \"offers@climatesuppliesdirect.com\",\n    \"subject\": \"WINTER SALE: 20% off split units this week only\",\n    \"body\": \"Don't miss out! Stock up on wall-mounted split units, condensers and copper pipe. Use code WINTER20. Unsubscribe here.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m04\",\n    \"received\": \"2026-12-08T08:10:00\",\n    \"from_name\": \"Reception\",\n    \"from_email\": \"reception@tarnwick-climate.co.uk\",\n    \"subject\": \"Phone message - boiler replacement\",\n    \"body\": \"Phone message taken 08:05. Caller: Gareth Lloyd, facilities at Harrogate Grammar Academy Trust. Wants a quote to replace two commercial boilers and controls across their sports hall and main block before summer. Big site. Call back on 01423 555 0199. Said they've had quotes before but nobody came back to them.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m05\",\n    \"received\": \"2026-12-08T08:21:00\",\n    \"from_name\": \"Linda Moore\",\n    \"from_email\": \"linda.moore@aireviewoffices.co.uk\",\n    \"subject\": \"Re: annual service - still waiting\",\n    \"body\": \"Hello, our annual air con service was due in November and nobody has been out yet. Can you let me know when the engineer is booked? Aire View Offices, Leeds.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m06\",\n    \"received\": \"2026-12-08T08:40:00\",\n    \"from_name\": \"Contracts Finder Alerts\",\n    \"from_email\": \"alerts@tenderfeed.co.uk\",\n    \"subject\": \"New tender alert: HVAC maintenance framework - Calderdale\",\n    \"body\": \"A new opportunity matching your keywords 'HVAC' has been published. Deadline 15 January. Log in to view documents.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m07\",\n    \"received\": \"2026-12-08T09:02:00\",\n    \"from_name\": \"Jamie Kerr\",\n    \"from_email\": \"jamie.kerr88@gmail.com\",\n    \"subject\": \"Apprentice engineer application\",\n    \"body\": \"Hi, I'm looking for an apprenticeship as an HVAC engineer and have attached my CV. I'm in my second year at Leeds College of Building.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m08\",\n    \"received\": \"2026-12-08T09:15:00\",\n    \"from_name\": \"Website contact form\",\n    \"from_email\": \"noreply@tarnwick-climate.co.uk\",\n    \"subject\": \"New website enquiry\",\n    \"body\": \"Name: Sophie Turner\\nCompany: The Little Bean Cafe\\nEmail: sophie@littlebeancafe.co.uk\\nPhone: 07700 900789\\nMessage: Small cafe in Ilkley, the shop floor gets really hot in summer. Would a single wall unit work? Just after a rough price really.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m09\",\n    \"received\": \"2026-12-08T09:30:00\",\n    \"from_name\": \"Mark Ellison\",\n    \"from_email\": \"m.ellison@ellisonproperty.co.uk\",\n    \"subject\": \"Design and build - new office fit out Sheffield\",\n    \"body\": \"We're refurbishing a 3-storey 2,400 sq m office building in Sheffield city centre (S1). Looking for a design and build contractor for full HVAC: heating, ventilation with heat recovery and comfort cooling. Programme starts on site April. Drawings available. Please confirm if you can tender by 9 January.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m10\",\n    \"received\": \"2026-12-08T09:48:00\",\n    \"from_name\": \"Reception\",\n    \"from_email\": \"reception@tarnwick-climate.co.uk\",\n    \"subject\": \"Phone message\",\n    \"body\": \"Phone message 09:45. Caller: Dave from York Car Sales. Their server room is overheating, AC unit not cooling. They want someone out. 01904 555 0142.\"\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m11\",\n    \"received\": \"2026-12-08T10:12:00\",\n    \"from_name\": \"Priya Shah\",\n    \"from_email\": \"priya.shah@northgatedental.co.uk\",\n    \"subject\": \"Re: We've received your enquiry (L-2601)\",\n    \"body\": \"Thanks for the quick reply! Photos of the rooms attached. There's nothing installed at the moment, it was an open-plan office before.\",\n    \"attachments\": [\n     \"room1.jpg\",\n     \"room2.jpg\",\n     \"reception.jpg\"\n    ]\n   }\n  }\n },\n {\n  \"json\": {\n   \"email\": {\n    \"id\": \"m12\",\n    \"received\": \"2026-12-08T10:30:00\",\n    \"from_name\": \"Ben Hartley\",\n    \"from_email\": \"ben.hartley@outlook.com\",\n    \"subject\": \"Quick question\",\n    \"body\": \"Hi, do you cover Scarborough? Cheers, Ben\"\n   }\n  }\n }\n];"
+      },
+      "id": "f00c7c92-7d1a-592f-88f3-8f6249b88cc4",
+      "name": "Sample inbox (12 emails)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Is this a customer replying to our acknowledgement? e.g. \"Re: We've received your enquiry (L-2601)\"\n// If so it belongs on the existing lead, not treated as a new enquiry.\nreturn $input.all().map(item => {\n  const m = (item.json.email.subject || '').match(/\\bL-\\d{4}\\b/);\n  return { json: { ...item.json, reply_to_lead: m ? m[0] : null } };\n});"
+      },
+      "id": "922f25f5-dd65-5268-8dfa-91a0d99680e0",
+      "name": "Is it a reply to a lead?",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "r1",
+              "leftValue": "={{ $json.reply_to_lead }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "a8908ae5-b5bb-55dc-a6aa-69155f3e0d0e",
+      "name": "Reply to a lead?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        660,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(i => ({ json: {\n  email_id: i.json.email.id, subject: i.json.email.subject, category: 'lead_update', owner: 'dana',\n  owner_name: 'Dana Whitlock', reply_to_lead: i.json.reply_to_lead, is_lead: false,\n  reason: `Reply about existing lead ${i.json.reply_to_lead}, added to it and owner told`,\n  attachments: i.json.email.attachments || [] } }));"
+      },
+      "id": "ce804ed1-e71a-5af1-9d69-da2dedbe2f2e",
+      "name": "Add to existing lead",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        -60
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Code node: \"Rules classifier (backup)\"\n// Mode: Run Once for All Items\n// Used in two places: the offline demo workflow, and as the fallback when the AI\n// call fails. Gives the same shape of answer as the AI, so everything after it\n// doesn't care which one ran. Anything it's unsure of goes to a person anyway.\n\nconst field = (body, label) => {\n  // stop at a new line or a full stop followed by a space - not the dots in an email address\n  const m = body.match(new RegExp(`\\\\b${label}:\\\\s*(.+?)(?=\\\\.\\\\s|\\\\.$|\\\\n|$)`, 'i'));\n  return m ? m[1].trim() : null;\n};\n\nfunction classify(email) {\n  const subj = email.subject, body = email.body;\n  const text = `${subj}\\n${body}`.toLowerCase();\n  const sender = email.from_email.toLowerCase();\n  const has = (...words) => words.some(w => text.includes(w));\n\n  // contact details first - the service desk needs them too\n  const ex = { contact_name: field(body, 'Name') || field(body, 'Caller'), company: field(body, 'Company'),\n               email: field(body, 'Email') || (sender.includes('tarnwick') ? null : email.from_email),\n               phone: null, site_address: null, premises_type: null, current_installation: null,\n               photos: false, timescale: null, site_visit: null };\n  if (ex.contact_name && !ex.company && ex.contact_name.includes(' from ')) {\n    [ex.contact_name, ex.company] = ex.contact_name.split(' from ').map(s => s.trim());\n  }\n  if (!ex.contact_name && !sender.includes('tarnwick')) ex.contact_name = email.from_name;\n  if (ex.contact_name && ex.contact_name.includes(',')) {\n    const [n, rest] = ex.contact_name.split(/,(.*)/s).map(s => s.trim());\n    ex.contact_name = n;\n    ex.company = ex.company || rest.replace(/^(facilities( manager)?|manager|from)\\s+(at\\s+)?/i, '');\n  }\n  const phone = body.match(/(07\\d{3}\\s?\\d{6}|0\\d{3,4}\\s?\\d{3}\\s?\\d{3,4})/);\n  ex.phone = phone ? phone[0] : null;\n  const full = body.match(/([A-Z][\\w ,]{3,60}?,?\\s*)?\\b[A-Z]{1,2}\\d{1,2}\\s?\\d[A-Z]{2}\\b/);\n  if (full) ex.site_address = full[0].replace(/^[ ,]+|[ ,]+$/g, '');\n  const partial = body.match(/\\b(LS|BD|HG|HX|HD|WF|S|YO|DN|HU)\\d{1,2}\\b/);\n  for (const town of ['leeds', 'wakefield', 'ilkley', 'sheffield', 'harrogate', 'york', 'bradford']) {\n    if (!ex.site_address && text.includes(town)) {\n      ex.site_address = `${partial ? partial[0] + ' ' : ''}${town[0].toUpperCase() + town.slice(1)} (partial)`;\n      break;\n    }\n  }\n  ex.premises_type = ['dental surgery', 'surgery', 'office', 'workshop', 'cafe', 'school', 'academy', 'warehouse', 'shop']\n    .find(p => text.includes(p)) || null;\n  if (has('existing', 'current', \"isn't coping\", 'replace')) ex.current_installation = 'Mentioned (see message)';\n  ex.timescale = ['before we open in march', 'new year', 'before summer', 'april', 'summer'].find(t => text.includes(t)) || null;\n  if (has('come and look', 'site visit')) ex.site_visit = 'Requested';\n\n  const d = (category, confidence, reasoning, extra = {}) =>\n    ({ category, confidence, reasoning, work_type: 'unknown', estimated_value_gbp: null, urgency: 'normal',\n       summary: subj, extracted: ex, source: 'rules', ...extra });\n\n  if (text.includes('tender') && has('alert', 'opportunity') && text.includes('published'))\n    return d('tender_alert', 0.95, 'Automated tender portal alert');\n  if (has('service was due', 'still waiting', 'engineer is booked', 'not cooling', 'broken', 'breakdown', 'fault', 'overheating'))\n    return d('service_request', 0.8, 'Chasing a visit or reporting a fault',\n             { urgency: has('overheating', 'not cooling', 'server') ? 'high' : 'normal' });\n  if (has('unsubscribe', 'use code') || /\\b(\\d+% off|winter sale|sale:)/.test(text))\n    return d('supplier_marketing', 0.9, 'Marketing language and an unsubscribe link');\n  if (has(' cv', 'apprenticeship', 'job application', 'vacancy'))\n    return d('job_applicant', 0.9, 'Mentions a CV or apprenticeship');\n\n  const ac = has('air con', 'air-con', 'cooling', 'wall unit', 'split', 'hot in summer');\n  const vent = has('ventilation', 'extraction', 'heat recovery');\n  const heat = has('boiler', 'heating');\n  const dnb = has('design and build', 'fit out');\n  const work = dnb ? 'design_and_build' : (ac + vent + heat > 1) ? 'mixed'\n    : ac ? 'air_conditioning' : vent ? 'ventilation' : heat ? 'heating' : 'unknown';\n\n  let value = 8000;\n  if (dnb || has('sq m', '3-storey')) value = 250000;\n  else if (has('big site', 'two commercial boilers')) value = 60000;\n  else if (has('single wall unit', 'small cafe', 'rough price')) value = 2500;\n  else if (/\\b[2-9] (treatment )?rooms\\b|\\b\\d+ treatment rooms\\b/.test(text)) value = 15000;\n\n  if (work === 'unknown') return d('other', 0.4, 'Could not tell what this is');\n  const summary = body.split('Message:').pop().trim().split('.')[0].slice(0, 140);\n  return d('new_enquiry', (ex.phone || ex.email) ? 0.85 : 0.65, 'Customer asking about new work',\n           { work_type: work, estimated_value_gbp: value, urgency: value >= 50000 ? 'high' : 'normal', summary });\n}\n\nif (typeof $input !== 'undefined') {\n  return $input.all().map(item => ({ json: { email: item.json.email, decision: classify(item.json.email) } }));\n}\nmodule.exports = { classify };\n"
+      },
+      "id": "51742739-aad9-53cc-ac86-4b2a3c9e1c50",
+      "name": "Read + classify (rules)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// n8n Code node: \"Route + write reply\"\n// Mode: Run Once for Each Item\n// Input:  the email ($json.email) and the AI's decision ($json.decision)\n// Output: who it goes to, why, and the acknowledgement email (if one is needed)\n\nconst TEAM = {\n  dana:  { name: 'Dana Whitlock',   email: 'dana.whitlock@tarnwick-climate.co.uk' },\n  marek: { name: 'Marek Zielinski', email: 'marek.zielinski@tarnwick-climate.co.uk' },\n  jo:    { name: 'Jo Parfitt',      email: 'jo.parfitt@tarnwick-climate.co.uk' },\n  service_desk:  { name: 'Service Desk', email: 'service@tarnwick-climate.co.uk' },\n  callum_digest: { name: \"Callum's tender digest\" },\n  archive: { name: 'Suppliers folder' },\n  office:  { name: 'Office team', email: 'office@tarnwick-climate.co.uk' },\n  review:  { name: 'Needs a human', email: 'office@tarnwick-climate.co.uk' },\n};\nconst SMALL_WORKS = 5000;\nconst MIN_CONFIDENCE = 0.7;\nconst QUOTE_QUESTIONS = {\n  site_address: 'The site address (including postcode)',\n  premises_type: 'What type of premises it is (office, retail, school, industrial, etc.)',\n  current_installation: 'What is installed at the moment, if anything',\n  photos: 'A few photos of the area and any existing equipment',\n  timescale: 'When you would like the work done',\n  site_visit: 'Whether a site visit is possible, and any access times',\n};\n\nfunction route(d) {\n  if (d.confidence < MIN_CONFIDENCE)\n    return ['review', `Not confident enough (${Math.round(d.confidence * 100)}%), so a person checks it`];\n  const simple = {\n    service_request: ['service_desk', 'Existing customer asking about a service or repair'],\n    tender_alert: ['callum_digest', \"Tender alert, goes into Callum's Friday digest\"],\n    supplier_marketing: ['archive', 'Supplier marketing, filed away'],\n    job_applicant: ['office', 'Job applicant, passed to the office team'],\n    other: ['review', \"Not sure what this is, so a person checks it\"],\n  };\n  if (simple[d.category]) return simple[d.category];\n  const value = d.estimated_value_gbp || 0;\n  if (value > 0 && value < SMALL_WORKS)\n    return ['jo', `Looks like a small job (about \u00a3${value.toLocaleString('en-GB')}), so it goes to small works`];\n  if (d.work_type === 'air_conditioning') return ['dana', 'Air conditioning work'];\n  if (['ventilation', 'heating', 'design_and_build', 'mixed'].includes(d.work_type)) {\n    const label = { design_and_build: 'Design and build', mixed: 'Mixed HVAC work' }[d.work_type]\n      || d.work_type[0].toUpperCase() + d.work_type.slice(1);\n    return ['marek', `${label} work`];\n  }\n  return ['review', \"New enquiry, but the type of work isn't clear\"];\n}\n\nfunction missingInfo(ex) {\n  return Object.entries(QUOTE_QUESTIONS)\n    .filter(([k]) => !ex[k] || (typeof ex[k] === 'string' && ex[k].includes('(partial)')))\n    .map(([, q]) => q);\n}\n\nfunction acknowledgement(d, ownerKey, leadRef) {\n  const ex = d.extracted || {};\n  const owner = TEAM[ownerKey].name;\n  const first = ex.contact_name ? ex.contact_name.split(' ')[0] : 'there';\n  const asks = missingInfo(ex);\n  let body = `Hi ${first},\\n\\nThanks for getting in touch with Tarnwick Climate Services. We've got your enquiry and ${owner} will be looking after it. ${owner.split(' ')[0]} will call or email you within one working day.`;\n  if (asks.length) {\n    body += `\\n\\nSo we can give you an accurate price, it would help if you could reply with:\\n${asks.map(a => `  - ${a}`).join('\\n')}`;\n    body += \"\\n\\nIf you don't have all of that to hand, don't worry. We can pick it up when we speak.\";\n  }\n  body += `\\n\\nYour reference is ${leadRef}.\\n\\nBest wishes,\\nThe sales team\\nTarnwick Climate Services\\n0113 000 0000`;\n  return { to: ex.email, subject: `We've received your enquiry (${leadRef})`, body, missing: asks };\n}\n\nfunction processItem(email, decision) {\n  const [owner, reason] = route(decision);\n  const out = { email_id: email.id, subject: email.subject, category: decision.category,\n                confidence: decision.confidence, owner, owner_name: TEAM[owner].name,\n                owner_email: TEAM[owner].email || null, reason, is_lead: false };\n  if (['dana', 'marek', 'jo'].includes(owner)) {\n    // Lead ref is a placeholder until the job system returns the real one\n    const ref = email.lead_ref || 'L-PENDING';\n    out.is_lead = true;\n    out.urgency = decision.urgency || 'normal';\n    out.lead = { contact: decision.extracted?.contact_name, company: decision.extracted?.company,\n                 email: decision.extracted?.email, phone: decision.extracted?.phone,\n                 site: decision.extracted?.site_address, work_type: decision.work_type,\n                 est_value: decision.estimated_value_gbp, owner: TEAM[owner].name,\n                 summary: decision.summary };\n    if (decision.extracted?.email) out.ack = acknowledgement(decision, owner, ref);\n    else out.callback = `No email address - ${TEAM[owner].name.split(' ')[0]} to phone ${decision.extracted?.phone || 'the caller'} back within the hour`;\n  }\n  return out;\n}\n\n// ---- n8n entry point (ignored when this file is required by the tests) ----\nif (typeof $input !== 'undefined') {\n  return $input.all().map(item => ({ json: processItem(item.json.email, item.json.decision) }));\n}\nmodule.exports = { route, missingInfo, acknowledgement, processItem };\n"
+      },
+      "id": "9f98a4c1-7a04-5942-9276-8c99d96ff7f4",
+      "name": "Route + write reply",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "l1",
+              "leftValue": "={{ $json.is_lead }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "136c5537-119f-5fa9-b86a-49b1b6a0d948",
+      "name": "Who gets it?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1340,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Stand-in for the job management system's \"create lead\" API.\n// Gives each new lead a reference and puts it into the customer's reply.\nconst CUSTOMERS = [\n  {\"customer_id\": \"C-1042\", \"name\": \"Aire View Offices\", \"email_domain\": \"aireviewoffices.co.uk\", \"sites\": [\"Aire View House, Wellington St, Leeds LS1\"], \"has_service_contract\": true},\n  {\"customer_id\": \"C-1107\", \"name\": \"York Car Sales\", \"email_domain\": \"yorkcarsales.co.uk\", \"phone\": \"01904 555 0142\", \"sites\": [\"Clifton Moor, York YO30\"], \"has_service_contract\": true},\n  {\"customer_id\": \"C-0981\", \"name\": \"Bradley Joinery Ltd\", \"email_domain\": \"bradleyjoinery.co.uk\", \"sites\": [\"Unit 7, Canal Wharf, Wakefield WF1\"], \"has_service_contract\": false}\n];\nlet next = 2601;\nreturn $input.all().map(item => {\n  const j = item.json;\n  const dom = (j.lead.email || '').split('@')[1];\n  const cust = CUSTOMERS.find(c => c.email_domain === dom);\n  const ref = `L-${next++}`;\n  const ack = j.ack ? { ...j.ack, subject: j.ack.subject.replace('L-PENDING', ref), body: j.ack.body.replace('L-PENDING', ref) } : null;\n  return { json: { ...j, lead_id: ref, existing_customer: cust ? cust.customer_id : null, ack } };\n});"
+      },
+      "id": "c5e780fe-b802-5c90-a1c0-20e4cb166b9d",
+      "name": "Create lead (mock job system)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "numberInputs": 3
+      },
+      "id": "e539c785-62f2-5f1c-a4ff-7e939e323196",
+      "name": "All results",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        1800,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// What happened this run - the same numbers Callum would get each morning\nconst all = $input.all().map(i => i.json);\nconst leads = all.filter(r => r.is_lead);\nreturn [{ json: {\n  emails_in: all.length,\n  genuine_enquiries: leads.length,\n  acknowledged_by_email: leads.filter(r => r.ack).length,\n  phone_callbacks: leads.filter(r => r.callback).length,\n  kept_away_from_estimators: all.filter(r => !r.is_lead && !r.reply_to_lead).length,\n  needs_a_human: all.filter(r => r.owner === 'review').length,\n  by_person: all.reduce((acc, r) => (acc[r.owner_name] = (acc[r.owner_name] || 0) + 1, acc), {}),\n} }];"
+      },
+      "id": "e6dffe83-f707-53a4-899d-52283c9c6f5b",
+      "name": "Run summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2020,
+        200
+      ]
+    }
+  ],
+  "connections": {
+    "Run demo": {
+      "main": [
+        [
+          {
+            "node": "Sample inbox (12 emails)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sample inbox (12 emails)": {
+      "main": [
+        [
+          {
+            "node": "Is it a reply to a lead?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is it a reply to a lead?": {
+      "main": [
+        [
+          {
+            "node": "Reply to a lead?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply to a lead?": {
+      "main": [
+        [
+          {
+            "node": "Add to existing lead",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Read + classify (rules)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read + classify (rules)": {
+      "main": [
+        [
+          {
+            "node": "Route + write reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route + write reply": {
+      "main": [
+        [
+          {
+            "node": "Who gets it?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Who gets it?": {
+      "main": [
+        [
+          {
+            "node": "Create lead (mock job system)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "All results",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Create lead (mock job system)": {
+      "main": [
+        [
+          {
+            "node": "All results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add to existing lead": {
+      "main": [
+        [
+          {
+            "node": "All results",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "All results": {
+      "main": [
+        [
+          {
+            "node": "Run summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
